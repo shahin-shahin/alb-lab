@@ -18,3 +18,8 @@ EC2 instances running Apache web servers.
 Application Load Balancer (ALB).
 Target Group and Listener for ALB.
 
+
+# key generate
+
+ssh-keygen -t rsa -b 2048 -f ~/.ssh/web_key -N ""
+
